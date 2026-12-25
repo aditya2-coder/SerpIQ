@@ -1,0 +1,1 @@
+SerpIQ is a full-stack SEO rank tracking web application built with React, TypeScript, Node.js, Express, and MongoDB. It lets authenticated users track target keywords for their domains, automatically scans Google search results (up to page 5) using Playwright and Browserbase, and records daily ranking snapshots, position changes, best rank, and top competitors over time.
